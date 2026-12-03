@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs><linearGradient id="bg" x1="75" y1="30" x2="810" y2="525" gradientUnits="userSpaceOnUse"><stop stop-color="#102332"/><stop offset="1" stop-color="#0A101A"/></linearGradient><linearGradient id="bin" x1="338" y1="176" x2="563" y2="453" gradientUnits="userSpaceOnUse"><stop stop-color="#A3F1DD"/><stop offset="1" stop-color="#3C9C94"/></linearGradient><radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 242 -297 0 455 260)" gradientUnits="userSpaceOnUse"><stop stop-color="#4EE2C0" stop-opacity=".24"/><stop offset="1" stop-color="#4EE2C0" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#bg)" d="M0 0h900v520H0z"/><path fill="url(#glow)" d="M0 0h900v520H0z"/>
+  <g opacity=".36" stroke="#70C9BB"><path d="M0 404h900M0 437h900M80 0v520M140 0v520M760 0v520M820 0v520"/><circle cx="450" cy="260" r="188"/><circle cx="450" cy="260" r="231" stroke-dasharray="2 12"/></g>
+  <ellipse cx="451" cy="447" rx="160" ry="22" fill="#48D8B2" fill-opacity=".15"/>
+  <path d="M345 184h211l-18 237a24 24 0 0 1-24 22H388a24 24 0 0 1-24-22l-19-237Z" fill="url(#bin)" stroke="#C4FFF1" stroke-opacity=".75" stroke-width="3"/>
+  <path d="M321 172c0-14 11-25 25-25h209c14 0 25 11 25 25v17H321v-17Z" fill="#D5FFF3"/><path d="M392 147v-21h118v21" stroke="#7BE0C7" stroke-width="9" stroke-linecap="round"/>
+  <path d="m429 256 18-25 17 25h-11l18 30-46-24h12l-8-6Z" fill="#0E645E"/>
+  <rect x="395" y="310" width="111" height="69" rx="13" fill="#153B3A" fill-opacity=".84" stroke="#D4FFF1" stroke-opacity=".56" stroke-width="2"/><circle cx="422" cy="344" r="10" fill="#72E2C9"/><path d="M446 335h39m-39 17h28" stroke="#D8FFF8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M284 139c27-34 54-50 84-53M617 109c40 18 69 45 88 79" stroke="#8EEBD9" stroke-linecap="round" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="280" cy="142" r="5" fill="#A8FFF0"/><circle cx="714" cy="191" r="4" fill="#A8FFF0"/><circle cx="675" cy="108" r="3" fill="#A8FFF0"/>
+  <text x="46" y="72" fill="#C5F4EA" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">STEAM / SMART SYSTEM</text>
+  <text x="48" y="475" fill="#8AB1B4" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">WASTE LESS. THINK FURTHER.</text>
+</svg>

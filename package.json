@@ -1,0 +1,31 @@
+{
+  "name": "regan-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "latest",
+    "@react-three/rapier": "latest",
+    "framer-motion": "latest",
+    "meshline": "^3.3.1",
+    "react": "latest",
+    "react-dom": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "latest",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "latest",
+    "gh-pages": "^6.3.0",
+    "tailwindcss": "latest",
+    "vite": "latest"
+  }
+}
