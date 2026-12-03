@@ -4,7 +4,7 @@ const profile = {
   name: "Regan",
   nickname: "Gan",
   roles: ["Creative Developer", "Pelajar"],
-  lanyardBandText: "DEVELOPER  •  PORTFOLIO  •  ",
+  lanyardBandText: "Pelajar  •  SMAN Negeri 1 Purwakarta  •  ",
   intro: "Aku suka membuat ide jadi sesuatu yang bisa dilihat, dicoba, dan terus dikembangkan—dari eksperimen STEAM sampai ruang digital interaktif.",
   aboutIntro: "Masih pelajar, selalu penasaran, dan suka bereksperimen dengan teknologi.",
   aboutDetails: [
