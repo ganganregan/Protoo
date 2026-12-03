@@ -18,7 +18,7 @@ const profile = {
   lanyardPhoto: publicAsset("lanyard.jpg"),
   spotifyUrl: "https://open.spotify.com/embed/playlist/1TItKssOzvtuO7PTXbVig4?utm_source=generator&theme=0",
   socials: [
-    { label: "Instagram", icon: "instagram", url: "" },
+    { label: "Instagram", icon: "instagram", url: "https://www.instagram.com/shikujikatoo?gwpx=MTR0cjhhNnJzengwYw==" },
     { label: "TikTok", icon: "tiktok", url: "" },
     { label: "GitHub", icon: "github", url: "" },
   ],
