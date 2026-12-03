@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs><linearGradient id="bg" x1="63" y1="9" x2="778" y2="522" gradientUnits="userSpaceOnUse"><stop stop-color="#111B34"/><stop offset="1" stop-color="#08101E"/></linearGradient><linearGradient id="water" x1="236" y1="291" x2="674" y2="424" gradientUnits="userSpaceOnUse"><stop stop-color="#6EE1F2"/><stop offset=".55" stop-color="#5699FF"/><stop offset="1" stop-color="#736DFF"/></linearGradient><radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(300 120 -145 364 511 272)" gradientUnits="userSpaceOnUse"><stop stop-color="#426EE8" stop-opacity=".28"/><stop offset="1" stop-color="#426EE8" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#bg)" d="M0 0h900v520H0z"/><path fill="url(#glow)" d="M0 0h900v520H0z"/>
+  <g stroke="#829DD7" stroke-opacity=".24"><path d="M0 400h900M0 440h900M80 0v520M140 0v520M760 0v520M820 0v520"/><path stroke-dasharray="3 10" d="m259 129 225 40 197-65M224 194l236 44 225-81M185 259l265 50 257-99M149 324l289 55 297-116"/></g>
+  <path d="M126 350c67-27 112-31 172-15 42 12 72 12 114-5 55-22 102-48 176-29 53 13 113 10 187-14" stroke="#A6B4D8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M135 354c68-19 124-20 176-3 55 19 94 22 142 1 58-26 110-49 170-29 57 19 118 11 159-1l-26 63H166l-31-31Z" fill="url(#water)" fill-opacity=".8" stroke="#9EDFFF" stroke-width="3"/>
+  <path d="M230 83c50-45 117-57 175-34 45 18 65 52 64 92-1 38-38 68-88 68H236c-36 0-58-24-54-57 3-30 23-55 48-69Z" fill="#172A4D" stroke="#8CC9FF" stroke-width="3"/><path d="M252 154c7-37 38-63 76-67 30-3 56 11 68 35" stroke="#A4E4FF" stroke-linecap="round" stroke-width="8"/><path d="m256 212-13 28m64-28-13 28m64-28-13 28m64-28-13 28" stroke="#71CFFF" stroke-linecap="round" stroke-width="7"/>
+  <path d="M557 353c16-52 33-77 71-95 37-17 71-15 108-1" stroke="#A6C2FF" stroke-width="3" stroke-dasharray="5 10"/><circle cx="557" cy="353" r="8" fill="#E0F7FF"/><circle cx="737" cy="257" r="8" fill="#A0B6FF"/>
+  <text x="47" y="69" fill="#C9DCFF" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">STEAM / WATER STUDY</text>
+  <text x="48" y="475" fill="#91A9D0" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">RAINFALL → SOIL → FLOW</text>
+</svg>
