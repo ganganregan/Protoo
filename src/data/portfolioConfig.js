@@ -3,7 +3,7 @@ const publicAsset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/,
 const profile = {
   name: "Regan",
   nickname: "Gan",
-  roles: ["3D Creative Developer", "React & Three.js Enthusiast"],
+  roles: ["Creative Developer", "Pelajar"],
   lanyardBandText: "DEVELOPER  •  PORTFOLIO  •  ",
   intro: "Aku suka membuat ide jadi sesuatu yang bisa dilihat, dicoba, dan terus dikembangkan—dari eksperimen STEAM sampai ruang digital interaktif.",
   aboutIntro: "Masih pelajar, selalu penasaran, dan suka bereksperimen dengan teknologi.",
